@@ -1,0 +1,17 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" fill="#F1F1EE"/>
+  <rect x="120" y="120" width="960" height="660" fill="#FAFAF7" stroke="#DADADA"/>
+  <line x1="320" y1="620" x2="760" y2="620" stroke="#1A1A1A" stroke-width="8"/>
+  <line x1="320" y1="620" x2="320" y2="250" stroke="#C94A3A" stroke-width="8"/>
+  <line x1="320" y1="620" x2="520" y2="430" stroke="#2F6FED" stroke-width="8"/>
+  <circle cx="320" cy="620" r="22" fill="#1A1A1A"/>
+  <path d="M760 620L724 602V638L760 620Z" fill="#1A1A1A"/>
+  <path d="M320 250L302 286H338L320 250Z" fill="#C94A3A"/>
+  <path d="M520 430L485 438L512 465L520 430Z" fill="#2F6FED"/>
+  <rect x="720" y="210" width="220" height="120" fill="white" stroke="#DADADA"/>
+  <rect x="760" y="250" width="30" height="30" fill="#1A1A1A"/>
+  <rect x="805" y="250" width="30" height="30" fill="#2F6FED"/>
+  <rect x="850" y="250" width="30" height="30" fill="#C94A3A"/>
+  <rect x="150" y="170" width="120" height="22" fill="#1A1A1A"/>
+  <rect x="150" y="210" width="220" height="14" fill="#6F6F6F"/>
+</svg>

@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>第一讲 | 基础英语界面熟悉</title>
+  <meta name="description" content="第一讲网页讲义：Maya 基础英语界面熟悉、快捷键复习与基础建模操作。">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark"></span>
+        <span class="brand-copy">
+          <strong>东明大学x淄博职业技术大学合作研修项目</strong>
+          <span>Lesson 01</span>
+        </span>
+      </a>
+      <div class="topbar-actions">
+        <a class="button button-secondary" href="../index.html">课程目录</a>
+        <a class="button button-primary" href="../../index.html">返回首页</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="overview">
+        <div class="hero-copy">
+          <p class="eyebrow">Lesson 01</p>
+          <h1>BASIC ENGLISH INTERFACE FAMILIARIZATION</h1>
+          <p class="hero-title-cn">第一讲 · 基础英语界面熟悉</p>
+          <p class="hero-summary">
+            本讲先熟悉 Maya 英文界面，再集中复习最常用的快捷键，
+            最后进入基础建模操作。讲义保留英文菜单名称，配合中文说明，
+            适合直接浏览、课后复习和后续打印为 PDF。
+          </p>
+          <div class="hero-meta">
+            <div class="meta-card">
+              <span class="meta-label">Focus</span>
+              <strong>English UI + Shortcuts + Modeling</strong>
+              <p>重点不是只看界面，而是尽快记住常用英文功能名和快捷键。</p>
+            </div>
+          </div>
+          <div class="hero-actions">
+            <a class="button button-primary" href="../index.html">返回课程目录</a>
+            <a class="button button-secondary" href="../../index.html">返回首页</a>
+            <a class="button button-ghost" href="./第一讲-基础英语界面熟悉.pdf" download="第一讲-基础英语界面熟悉.pdf">下载课程 PDF</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="visual-frame visual-frame-hero">
+            <img src="../../assets/lesson-01/cover-art.svg" alt="第一讲封面插图">
+          </div>
+          <div class="pixel-corners">
+            <span></span><span></span><span></span><span></span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-head">
+          <span class="section-index">01</span>
+          <div>
+            <h2>Shortcut Review</h2>
+            <p class="section-subtitle">快捷键重点复习</p>
+          </div>
+        </div>
+        <div class="skill-stack">
+          <article class="skill-block">
+            <div class="skill-copy">
+              <span class="panel-label">Shortcut Basics</span>
+              <h3>常用基础快捷键</h3>
+              <p><strong>说明：</strong>这一部分不只是认识英文界面，还要立刻记住最常用的快捷键，因为后面每一个建模动作都离不开这些操作。</p>
+              <p><strong>核心快捷键：</strong><code>Q</code> Select Tool，<code>W</code> Move Tool，<code>E</code> Rotate Tool，<code>R</code> Scale Tool，<code>F</code> Frame Selected。</p>
+              <p><strong>视图操作：</strong><code>Alt + 鼠标左键</code> 旋转视图，<code>Alt + 鼠标中键</code> 平移视图，<code>Alt + 鼠标右键</code> 缩放视图。</p>
+              <p><strong>补充快捷键：</strong><code>D / Insert</code> 用于编辑 Pivot，<code>Ctrl + D</code> 是普通复制，<code>Shift + D</code> 是带上一次变换继续复制，<code>Ctrl + G</code> 是 Group，<code>Shift + P</code> 是 Unparent。</p>
+              <div class="idea-box">
+                <p><strong>运用思路：</strong>先把 Q、W、E、R 这一组练熟，再配合 F 和 Alt 视图操作，就能先完成最基础的观察、切换和变换。</p>
+              </div>
+            </div>
+            <aside class="skill-side">
+              <div class="visual-frame skill-frame">
+                <img src="../../assets/lesson-01/axis-placeholder.svg" alt="基础快捷键示意图">
+              </div>
+              <div class="skill-summary">
+                <strong>Summary</strong>
+                <ul>
+                  <li>Q 选择</li>
+                  <li>W 移动</li>
+                  <li>E 旋转</li>
+                  <li>R 缩放</li>
+                  <li>F 聚焦当前对象</li>
+                </ul>
+              </div>
+            </aside>
+          </article>
+
+          <article class="skill-block">
+            <div class="skill-copy">
+              <span class="panel-label">Snap Shortcuts</span>
+              <h3>吸附与切换快捷键</h3>
+              <p><strong>说明：</strong>这部分是后续建模最常用的精确操作，也是最容易忘的地方，所以必须单独强调。</p>
+              <p><strong>吸附快捷键：</strong><code>V</code> Snap to Point，<code>X</code> Snap to Grid，<code>C</code> Snap to Curve。</p>
+              <p><strong>工具联动：</strong>按住 <code>W / E / R + 鼠标左键</code> 可以快速切换工具相关选项，例如坐标轴方向和对称设置。</p>
+              <p><strong>补充用法：</strong><code>D + V</code> 是特别常用的一组配合键。先按 <code>D</code> 进入 Pivot 编辑，再按住 <code>V</code> 做点吸附，可以把枢轴精确吸到某个顶点上。</p>
+              <div class="idea-box">
+                <p><strong>运用思路：</strong>想精确对点就按 V，想吸到网格就按 X，想沿曲线吸附就按 C。这三个键后面在摆放模型、对齐结构、调整位置时会反复用到。</p>
+              </div>
+            </div>
+            <aside class="skill-side">
+              <div class="visual-frame skill-frame">
+                <img src="../../assets/lesson-01/face-placeholder.svg" alt="吸附快捷键示意图">
+              </div>
+              <div class="skill-summary">
+                <strong>Summary</strong>
+                <ul>
+                  <li>V 点吸附</li>
+                  <li>X 网格吸附</li>
+                  <li>C 曲线吸附</li>
+                  <li>W / E / R + 左键查看工具扩展菜单</li>
+                </ul>
+              </div>
+            </aside>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-head">
+          <span class="section-index">02</span>
+          <div>
+            <h2>Core Modeling Skills</h2>
+            <p class="section-subtitle">左侧详细说明，右侧图示与总结</p>
+          </div>
+        </div>
+        <div class="skill-stack">
+          <article class="skill-block">
+            <div class="skill-copy">
+              <span class="panel-label">Axis Orientation</span>
+              <h3>坐标轴操作与吸附</h3>
+              <p><strong>说明：</strong>用于改变移动、旋转、缩放时的参考方向，是基础建模中最先要掌握的操作之一。理解世界坐标、物体坐标和局部方向后，摆放模型时会更不容易走偏。</p>
+              <p><strong>英文路径：</strong>按住 <code>W + 鼠标左键</code> 打开方向菜单，切换 <code>World</code>、<code>Object</code>、<code>Component</code>、<code>Normal</code>、<code>Custom</code>。</p>
+              <p><strong>方向理解：</strong><code>World</code> 表示始终沿世界坐标 X / Y / Z 方向移动；<code>Object</code> 表示沿物体自身方向移动；<code>Component</code> 和 <code>Normal</code> 更适合点、边、面的局部编辑。</p>
+              <p><strong>操作方法：</strong>先用方块观察世界坐标移动，再旋转模型后切换 Object，看局部坐标跟着模型方向变化。之后再配合 <code>V</code> 点吸附、<code>X</code> 网格吸附、<code>C</code> 曲线吸附。</p>
+              <p><strong>注意：</strong>如果发现移动方向不对，先检查当前 Axis Orientation。</p>
+              <div class="idea-box">
+                <p><strong>运用思路：</strong>摆放大位置时先用 <code>World</code>，贴合物体方向时再切到 <code>Object</code>，最后配合 <code>V</code>、<code>X</code>、<code>C</code> 做精确吸附。</p>
+              </div>
+            </div>
+            <aside class="skill-side">
+              <div class="visual-frame skill-frame">
+                <img src="../../assets/lesson-01/axis-placeholder.svg" alt="坐标轴操作示意图">
+              </div>
+              <div class="skill-summary">
+                <strong>Summary</strong>
+                <ul>
+                  <li>核心键位：<code>W</code>、<code>V</code>、<code>X</code>、<code>C</code></li>
+                  <li>重点区分：World 与 Object</li>
+                  <li>用途：精确移动、对齐、吸附</li>
+                </ul>
+              </div>
+            </aside>
+          </article>
+
+          <article class="skill-block">
+            <div class="skill-copy">
+              <span class="panel-label">Pivot Editing</span>
+              <h3>Pivot 调整与 D + V 吸附</h3>
+              <p><strong>说明：</strong>Pivot 是移动、旋转、缩放的参考点。很多时候模型虽然能选中，但旋转位置不对，原因往往不是工具坏了，而是 Pivot 位置不对。</p>
+              <p><strong>快捷键：</strong><code>D</code> 或 <code>Insert</code> 进入 Pivot 编辑状态；常用菜单为 <code>Modify &gt; Center Pivot</code>。</p>
+              <p><strong>操作步骤：</strong>选中对象后按 <code>D</code>，此时可以单独移动 Pivot；如果想把 Pivot 准确吸到顶点，继续按住 <code>V</code> 做点吸附；完成后再次按 <code>D</code> 退出。</p>
+              <p><strong>常见用途：</strong>做门的旋转轴、窗户转折点、栏杆重复轴心时，这一步非常常用。把 Pivot 调整清楚，后面做旋转阵列和局部变换都会更顺。</p>
+              <p><strong>补充：</strong>如果只是想把枢轴放回模型中心，可直接使用 <code>Modify &gt; Center Pivot</code>。</p>
+              <div class="idea-box">
+                <p><strong>运用思路：</strong>需要做门轴、窗户转折、旋转阵列之前，先检查 Pivot；需要精确贴到顶点时，再配合 <code>D + V</code> 使用。</p>
+              </div>
+            </div>
+            <aside class="skill-side">
+              <div class="visual-frame skill-frame">
+                <img src="../../assets/lesson-01/axis-placeholder.svg" alt="Pivot 调整示意图">
+              </div>
+              <div class="skill-summary">
+                <strong>Summary</strong>
+                <ul>
+                  <li>D / Insert：编辑 Pivot</li>
+                  <li>D + V：把 Pivot 吸到顶点</li>
+                  <li>Center Pivot：回到中心</li>
+                </ul>
+              </div>
+            </aside>
+          </article>
+
+          <article class="skill-block">
+            <div class="skill-copy">
+              <span class="panel-label">Boolean</span>
+              <h3>布尔</h3>
+              <p><strong>说明：</strong>布尔是快速得到复杂体块的常见方法，适合先看到减掉一块、合并一块的直观结果。</p>
+              <p><strong>英文路径：</strong><code>Mesh &gt; Booleans</code></p>
+              <p><strong>操作方法：</strong>使用一个立方体和一个圆柱体观察三种常见结果：<code>Difference</code> 挖洞，<code>Union</code> 合并，<code>Intersection</code> 取交集。</p>
+              <p><strong>使用前整理：</strong>做布尔前，建议先执行 <code>Modify &gt; Freeze Transformations</code>，必要时再执行 <code>Edit &gt; Delete by Type &gt; History</code>，这样更容易得到稳定结果。</p>
+              <p><strong>注意：</strong>布尔完成后要检查拓扑。布尔虽然方便，但容易产生三角面、细长面和法线问题。</p>
+              <div class="idea-box">
+                <p><strong>运用思路：</strong>布尔适合快速开孔、合体和取交集；先求结果，再回头检查拓扑和清理历史记录。</p>
+              </div>
+            </div>
+            <aside class="skill-side">
+              <div class="visual-frame skill-frame">
+                <img src="../../assets/lesson-01/boolean-placeholder.svg" alt="布尔操作示意图">
+              </div>
+              <div class="skill-summary">
+                <strong>Summary</strong>
+                <ul>
+                  <li>Difference：减去</li>
+                  <li>Union：合并</li>
+                  <li>Intersection：交集</li>
+                </ul>
+              </div>
+            </aside>
+          </article>
+
+          <article class="skill-block">
+            <div class="skill-copy">
+              <span class="panel-label">Fill Hole</span>
+              <h3>补洞</h3>
+              <p><strong>说明：</strong>补洞用于封闭模型开口，常见于删除面之后需要把模型重新封上，或者布尔以后出现边界开口时的整理。</p>
+              <p><strong>英文路径：</strong><code>Mesh &gt; Fill Hole</code></p>
+              <p><strong>操作方法：</strong>先删除模型顶部一块面，形成明显缺口，再选中开口边界执行 <code>Fill Hole</code>。</p>
+              <p><strong>补充工具：</strong>如果自动补洞不合适，还可以用 <code>Mesh Tools &gt; Append to Polygon Tool</code> 手动补面；如果是两圈边之间需要连面，可以用 <code>Edit Mesh &gt; Bridge</code>。</p>
+              <p><strong>注意：</strong>补洞只是先把洞补上，不代表拓扑已经完美，后续还可能要继续加线或优化四边面。</p>
+              <div class="idea-box">
+                <p><strong>运用思路：</strong>简单开口先用 <code>Fill Hole</code>，边界复杂时再换 <code>Append to Polygon Tool</code> 或 <code>Bridge</code> 处理。</p>
+              </div>
+            </div>
+            <aside class="skill-side">
+              <div class="visual-frame skill-frame">
+                <img src="../../assets/lesson-01/face-placeholder.svg" alt="补洞操作示意图">
+              </div>
+              <div class="skill-summary">
+                <strong>Summary</strong>
+                <ul>
+                  <li>先选边界边</li>
+                  <li>再执行 Fill Hole</li>
+                  <li>补完后继续检查面结构</li>
+                </ul>
+              </div>
+            </aside>
+          </article>
+
+          <article class="skill-block">
+            <div class="skill-copy">
+              <span class="panel-label">Extrude</span>
+              <h3>挤出、Inset 与 Offset</h3>
+              <p><strong>说明：</strong>挤出是基础建模里最核心的操作之一，几乎所有盒式建模都会用到。它不仅能把面向外拉，还能通过 Offset 做出内缩边框。</p>
+              <p><strong>快捷键与路径：</strong><code>Ctrl + E</code>，或 <code>Edit Mesh &gt; Extrude</code>。</p>
+              <p><strong>关键参数：</strong><code>Local Translate Z</code> 控制沿法线方向推出，<code>Offset</code> 控制内缩或外扩，<code>Divisions</code> 控制分段数。</p>
+              <p><strong>Inset Faces：</strong>可以理解为“先挤出，再把 <code>Local Translate Z</code> 保持为 0，只调 <code>Offset</code>”，这样最容易看懂。</p>
+              <p><strong>Keep Faces Together：</strong>打开时多个面会作为一个整体挤出；关闭时每个面各自独立挤出。这个选项非常适合用来对比讲解。</p>
+              <div class="idea-box">
+                <p><strong>运用思路：</strong>先用 <code>Offset</code> 做边框，再用 <code>Local Translate Z</code> 推出厚度；需要整体挤出还是单独挤出，再看 <code>Keep Faces Together</code>。</p>
+              </div>
+            </div>
+            <aside class="skill-side">
+              <div class="visual-frame skill-frame">
+                <img src="../../assets/lesson-01/face-placeholder.svg" alt="挤出与 Offset 示意图">
+              </div>
+              <div class="skill-summary">
+                <strong>Summary</strong>
+                <ul>
+                  <li>Ctrl + E：Extrude</li>
+                  <li>Offset：内缩 / 外扩</li>
+                  <li>Local Translate Z：推出高度</li>
+                  <li>Keep Faces Together：整体或独立挤出</li>
+                </ul>
+              </div>
+            </aside>
+          </article>
+
+          <article class="skill-block">
+            <div class="skill-copy">
+              <span class="panel-label">Array</span>
+              <h3>阵列</h3>
+              <p><strong>说明：</strong>阵列适合批量复制有规律的模型，尤其适合窗户、栏杆、台阶、机械重复件等内容，效果非常直观。</p>
+              <p><strong>英文路径：</strong><code>Edit &gt; Duplicate Special &gt; Options</code></p>
+              <p><strong>操作方法：</strong>先做一根简单立柱，然后在选项中设置 <code>Translate</code> 和 <code>Number of Copies</code>。如果要圆形阵列，再用 <code>Rotate</code> 配合复制数量完成环形分布。</p>
+              <p><strong>圆形阵列：</strong>例如需要 12 份平均分布，可以用 <code>360 / 12 = 30</code>，把 <code>Rotate Y</code> 设为 30，<code>Number of Copies</code> 通常设为 11，因为原物体本身已经算 1 个。</p>
+              <p><strong>注意：</strong>要强调 Duplicate Special 是带规则的复制，不是普通 Ctrl + D。</p>
+              <div class="idea-box">
+                <p><strong>运用思路：</strong>直线重复主要看 <code>Translate</code>，圆形重复主要看 <code>Rotate</code>；复制数量要记得把原物体本身也算进去。</p>
+              </div>
+            </div>
+            <aside class="skill-side">
+              <div class="visual-frame skill-frame">
+                <img src="../../assets/lesson-01/array-placeholder.svg" alt="阵列操作示意图">
+              </div>
+              <div class="skill-summary">
+                <strong>Summary</strong>
+                <ul>
+                  <li>核心面板：Duplicate Special</li>
+                  <li>关键参数：Translate / Rotate / Copies</li>
+                  <li>适合：重复结构建模</li>
+                </ul>
+              </div>
+            </aside>
+          </article>
+
+          <article class="skill-block">
+            <div class="skill-copy">
+              <span class="panel-label">Group</span>
+              <h3>打组与解组</h3>
+              <p><strong>说明：</strong>打组用于整理层级、统一移动多个对象，也能让场景结构更清晰。对于初学者来说，理解 Group 比盲目堆对象更重要。</p>
+              <p><strong>英文路径：</strong><code>Edit &gt; Group</code> / <code>Edit &gt; Ungroup</code></p>
+              <p><strong>操作方法：</strong>选择多个模型执行 <code>Group</code>，再在 <code>Outliner</code> 中查看新的父子关系；需要拆开时再使用 <code>Ungroup</code>。</p>
+              <p><strong>命名建议：</strong>可以用 <code>house_grp</code>、<code>window_grp</code>、<code>door_grp</code>、<code>fence_grp</code> 这种命名方式，后面层级会清楚很多。</p>
+              <p><strong>注意：</strong><code>Hierarchy</code> 乱掉或出现不知名连线时，先打开 <code>Outliner</code> 检查层级，不要直接乱删对象。</p>
+              <div class="idea-box">
+                <p><strong>运用思路：</strong>先用 <code>Group</code> 整理结构，再用 <code>Outliner</code> 检查层级；场景一多，命名规范会比随手堆对象更重要。</p>
+              </div>
+            </div>
+            <aside class="skill-side">
+              <div class="visual-frame skill-frame">
+                <img src="../../assets/lesson-01/group-placeholder.svg" alt="打组与解组示意图">
+              </div>
+              <div class="skill-summary">
+                <strong>Summary</strong>
+                <ul>
+                  <li>Group：建立共同父级</li>
+                  <li>Ungroup：拆开层级关系</li>
+                  <li>配合 Outliner 检查结构</li>
+                </ul>
+              </div>
+            </aside>
+          </article>
+
+          <article class="skill-block">
+            <div class="skill-copy">
+              <span class="panel-label">Combine / Separate</span>
+              <h3>Combine 与 Separate</h3>
+              <p><strong>说明：</strong><code>Group</code> 只是层级关系整理，不会真的把几何体焊成一个模型；<code>Combine</code> 才是把多个对象合成一个几何体。这个区别需要单独分清。</p>
+              <p><strong>英文路径：</strong><code>Mesh &gt; Combine</code> / <code>Mesh &gt; Separate</code></p>
+              <p><strong>Combine：</strong>适合把多个对象先合并成一个整体，方便后续统一编辑；但 Combine 之后通常还要继续检查点是否真正焊接，需要时再配合 Merge。</p>
+              <p><strong>Separate：</strong>适合把已经合并在一起的几何体重新拆开，恢复成多个对象。</p>
+              <p><strong>注意区分：</strong><code>Group</code> 是层级，<code>Combine</code> 是几何体；<code>Ungroup</code> 是拆层级，<code>Separate</code> 是拆几何体。</p>
+              <div class="idea-box">
+                <p><strong>运用思路：</strong>只想整理结构就用 <code>Group</code>，真的要把模型并成一个几何体再编辑时才用 <code>Combine</code>。</p>
+              </div>
+            </div>
+            <aside class="skill-side">
+              <div class="visual-frame skill-frame">
+                <img src="../../assets/lesson-01/group-placeholder.svg" alt="Combine 与 Separate 示意图">
+              </div>
+              <div class="skill-summary">
+                <strong>Summary</strong>
+                <ul>
+                  <li>Group：层级整理</li>
+                  <li>Combine：几何体合并</li>
+                  <li>Ungroup：拆层级</li>
+                  <li>Separate：拆几何体</li>
+                </ul>
+              </div>
+            </aside>
+          </article>
+
+          <article class="skill-block">
+            <div class="skill-copy">
+              <span class="panel-label">Symmetry</span>
+              <h3>对称编辑</h3>
+              <p><strong>说明：</strong>实时关联镜像并不只有一种方式，<code>Symmetry</code> 就是其中一种。它适合在建模过程中边改边镜像，改左边点、边、面时，右边会自动一起变化。</p>
+              <p><strong>位置一般在：</strong><code>Modeling Toolkit &gt; Symmetry</code>，或者按住 <code>W / E / R + 鼠标左键</code> 打开菜单，在里面找到 <code>Symmetry</code>。</p>
+              <p><strong>常用设置：</strong><code>Symmetry</code> 表示开启对称编辑；<code>Object X / Y / Z</code> 表示按物体自身轴对称；<code>World X / Y / Z</code> 表示按世界坐标轴对称；<code>Topology</code> 表示按拓扑对称；<code>Off</code> 表示关闭对称。</p>
+              <p><strong>理解方式：</strong><code>Object X / Y / Z</code> 更适合按物体自身轴线做对称；<code>World X / Y / Z</code> 更适合按场景世界轴对称；<code>Topology</code> 则适合拓扑已经对称但空间位置未必完全对齐的模型。</p>
+              <p><strong>补充说明：</strong>Autodesk 官方说明里，<code>Symmetry</code> 就是把模型一侧的细节反映到另一侧，而且对称设置在切换工具后也会保持。</p>
+              <div class="idea-box">
+                <p><strong>运用思路：</strong>想一次性镜像模型，用 <code>Mesh &gt; Mirror</code>；想在建模过程中左右一起动，用 <code>Symmetry</code>。这是第一种实时关联镜像方式。</p>
+              </div>
+            </div>
+            <aside class="skill-side">
+              <div class="visual-frame skill-frame">
+                <img src="../../assets/lesson-01/instance-placeholder.svg" alt="对称编辑示意图">
+              </div>
+              <div class="skill-summary">
+                <strong>Summary</strong>
+                <ul>
+                  <li>改左边，右边同步</li>
+                  <li>Object X / Y / Z：按物体自身轴对称</li>
+                  <li>World X / Y / Z：按世界坐标轴对称</li>
+                  <li>Topology：按拓扑对称</li>
+                  <li>Off：关闭对称</li>
+                  <li>切换工具后设置通常会保留</li>
+                </ul>
+              </div>
+            </aside>
+          </article>
+
+          <article class="skill-block">
+            <div class="skill-copy">
+              <span class="panel-label">Instance Mirror</span>
+              <h3>实时关联镜像</h3>
+              <p><strong>说明：</strong><code>Instance + Scale -1</code> 是另一种实时关联镜像方式，也就是第二种。它比对称编辑更直观，原模型一改，镜像出来的那一半也会一起变化。</p>
+              <p><strong>英文路径：</strong><code>Edit &gt; Duplicate Special &gt; Options</code></p>
+              <p><strong>操作方法：</strong>先选中模型，再打开 <code>Edit &gt; Duplicate Special &gt; Options</code>。</p>
+              <p><strong>设置方法：</strong>把 <code>Geometry Type</code> 设置为 <code>Instance</code>。</p>
+              <p><strong>根据方向设置负缩放：</strong>左右镜像设置 <code>Scale X = -1</code>；上下镜像设置 <code>Scale Y = -1</code>；前后镜像设置 <code>Scale Z = -1</code>。</p>
+              <p><strong>最后一步：</strong>点击 <code>Apply</code>。</p>
+              <p><strong>效果：</strong>这样你继续改原模型的点、边、面，镜像出来的那一半也会一起变化。</p>
+              <div class="idea-box">
+                <p><strong>运用思路：</strong><code>Instance + Scale -1</code> 特别适合角色左右对称、房屋左右结构、窗户、栏杆、机械零件这类需要实时关联镜像的内容。</p>
+                <p><strong>对比理解：</strong>实时关联镜像可以分成两种：<code>Symmetry</code> 适合一边改一边同步编辑；<code>Instance + Scale -1</code> 适合做实例关联镜像。</p>
+              </div>
+            </div>
+            <aside class="skill-side">
+              <div class="visual-frame skill-frame">
+                <img src="../../assets/lesson-01/instance-placeholder.svg" alt="实时关联镜像示意图">
+              </div>
+              <div class="skill-summary">
+                <strong>Summary</strong>
+                <ul>
+                  <li>Geometry Type = Instance</li>
+                  <li>左右镜像：Scale X = -1</li>
+                  <li>上下镜像：Scale Y = -1</li>
+                  <li>前后镜像：Scale Z = -1</li>
+                  <li>点击 Apply 生效</li>
+                  <li>改原模型，镜像半边同步变化</li>
+                  <li>适合角色、房屋、窗户、栏杆、机械零件</li>
+                </ul>
+              </div>
+            </aside>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-head">
+          <span class="section-index">03</span>
+          <div>
+            <h2>Edit Mesh</h2>
+            <p class="section-subtitle">编辑网格与组件常用命令</p>
+          </div>
+        </div>
+        <div class="manual-grid">
+          <article class="manual-card">
+            <span class="panel-label">Components</span>
+            <h3>Edit Mesh 编辑网格</h3>
+            <p><code>Add Divisions</code> 增加分段</p>
+            <p><code>Bevel</code> 倒角</p>
+            <p><code>Bridge</code> 桥接</p>
+            <p><code>Circularize</code> 圆形化 / 圆化</p>
+            <p><code>Collapse</code> 塌陷 / 收拢</p>
+            <p><code>Connect</code> 连接</p>
+            <p><code>Detach</code> 分离组件 / 断开</p>
+            <p><code>Extrude</code> 挤出</p>
+            <p><code>Smart Extrude</code> 智能挤出</p>
+            <p><code>Merge</code> 合并点 / 合并组件</p>
+            <p><code>Merge to Center</code> 合并到中心</p>
+            <p><code>Transform</code> 变换</p>
+            <p><code>Flip</code> 翻转</p>
+            <p><code>Symmetrize</code> 对称化 / 对称修正</p>
+          </article>
+
+          <article class="manual-card">
+            <span class="panel-label">Vertex / Edge</span>
+            <h3>点与边</h3>
+            <p><strong>Vertex 点</strong></p>
+            <p><code>Average Vertices</code> 平均化顶点 / 平滑点位置</p>
+            <p><code>Chamfer Vertices</code> 顶点倒角</p>
+            <p><code>Reorder Vertices</code> 重新排序顶点</p>
+            <p><strong>Edge 边</strong></p>
+            <p><code>Delete Edge/Vertex</code> 删除边 / 点</p>
+            <p><code>Edit Edge Flow</code> 编辑边流 / 调整边线走向</p>
+            <p><code>Flip Triangle Edge</code> 翻转三角面边</p>
+            <p><code>Spin Edge Backward</code> 边向后旋转</p>
+            <p><code>Spin Edge Forward</code> 边向前旋转</p>
+          </article>
+
+          <article class="manual-card">
+            <span class="panel-label">Face / Curve</span>
+            <h3>面与曲线</h3>
+            <p><strong>Face 面</strong></p>
+            <p><code>Assign Invisible Faces</code> 指定不可见面 / 设置隐藏面</p>
+            <p><code>Duplicate</code> 复制面</p>
+            <p><code>Extract</code> 提取面 / 分离选中面</p>
+            <p><code>Poke</code> 中心加点 / 面中心刺点</p>
+            <p><code>Wedge</code> 楔形挤出 / 楔形变形</p>
+            <p><strong>Curve 曲线</strong></p>
+            <p><code>Project Curve on Mesh</code> 将曲线投射到网格上</p>
+            <p><code>Split Mesh with Projected Curve</code> 用投射曲线切分网格</p>
+          </article>
+
+          <article class="manual-card">
+            <span class="panel-label">Key Tools</span>
+            <h3>课堂常用重点</h3>
+            <p><code>Bevel</code> 倒角：让边缘不那么硬</p>
+            <p><code>Bridge</code> 桥接：连接两组边或两个洞</p>
+            <p><code>Connect</code> 连接：在点、边之间生成连接线</p>
+            <p><code>Extrude</code> 挤出：拉出面、做门窗、厚度</p>
+            <p><code>Merge</code> 合并点：把重叠点焊接起来</p>
+            <p><code>Merge to Center</code> 合并到中心：多个点合到中心位置</p>
+            <p><code>Detach</code> 断开：把连接的点边面断开</p>
+            <p><code>Extract</code> 提取面：把选中的面单独分离出来</p>
+            <p><code>Poke</code> 中心加点：面中心加一个点，形成三角结构</p>
+            <p><code>Symmetrize</code> 对称化：修正左右对称模型</p>
+          </article>
+
+          <article class="manual-card">
+            <span class="panel-label">Memory</span>
+            <h3>一句话记忆</h3>
+            <p><code>Edit Mesh</code> 主要管点、边、面的建模修改；<code>Mesh</code> 菜单主要管整个模型，比如布尔、镜像、合并、分离。</p>
+          </article>
+          <article class="manual-card">
+            <span class="panel-label">Idea</span>
+            <h3>运用思路</h3>
+            <p>看到点、边、面的局部修改，优先想到 <code>Edit Mesh</code>；看到整个模型层面的布尔、镜像、合并、分离，再去看 <code>Mesh</code> 菜单。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-head">
+          <span class="section-index">04</span>
+          <div>
+            <h2>Class Notes</h2>
+            <p class="section-subtitle">使用提醒</p>
+          </div>
+        </div>
+        <div class="manual-grid">
+          <article class="manual-card">
+            <span class="panel-label">Tip</span>
+            <h3>为什么保留英文菜单名</h3>
+            <p>Maya 中保留英文菜单名，可以直接对应软件界面，后续查官方文档、看教程和复习操作都会更方便。</p>
+          </article>
+          <article class="manual-card">
+            <span class="panel-label">Note</span>
+            <h3>如果找不到 Tool Settings</h3>
+            <p>双击左侧工具栏中的 <code>Move Tool</code>、<code>Rotate Tool</code> 或 <code>Scale Tool</code> 图标，即可打开对应的 <code>Tool Settings</code> 面板。</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>第一讲 · 基础英语界面熟悉</strong>
+      </div>
+      <div class="footer-links">
+        <span id="updated-at"></span>
+      </div>
+    </footer>
+  </div>
+
+  <script src="../../script.js"></script>
+</body>
+</html>

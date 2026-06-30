@@ -1,0 +1,19 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" fill="#F1F1EE"/>
+  <rect x="110" y="90" width="980" height="720" rx="24" fill="#FAFAF7" stroke="#DADADA"/>
+  <rect x="170" y="160" width="320" height="320" fill="white" stroke="#DADADA"/>
+  <path d="M260 365L330 250L420 305L350 420L260 365Z" stroke="#1A1A1A" stroke-width="8"/>
+  <path d="M330 250L330 365L420 420V305L330 250Z" stroke="#2F6FED" stroke-width="8"/>
+  <path d="M260 365L260 250L330 195L330 250L260 365Z" stroke="#C94A3A" stroke-width="8"/>
+  <rect x="590" y="180" width="360" height="28" fill="#1A1A1A"/>
+  <rect x="590" y="238" width="250" height="18" fill="#6F6F6F"/>
+  <rect x="590" y="310" width="300" height="16" fill="#DADADA"/>
+  <rect x="590" y="344" width="260" height="16" fill="#DADADA"/>
+  <rect x="590" y="378" width="320" height="16" fill="#DADADA"/>
+  <rect x="590" y="460" width="120" height="120" fill="#2F6FED"/>
+  <rect x="730" y="460" width="120" height="120" fill="#1A1A1A"/>
+  <rect x="870" y="460" width="120" height="120" fill="#C94A3A"/>
+  <rect x="590" y="630" width="400" height="1" fill="#DADADA"/>
+  <rect x="1040" y="130" width="24" height="24" fill="#2F6FED"/>
+  <rect x="1040" y="730" width="24" height="24" fill="#C94A3A"/>
+</svg>
